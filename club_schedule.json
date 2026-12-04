@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:33+01:00",
+  "generated_at": "2026-12-04T09:26+01:00",
   "clubs": [
     {
       "club_url": "https://meetandplay.nl/club/70359",
@@ -50,7 +50,6 @@
       "strategy": "dagelijks",
       "window_days": 13,
       "release_hours": [
-        0,
         2
       ]
     },
