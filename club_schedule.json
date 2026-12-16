@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:07+01:00",
+  "generated_at": "2026-12-16T05:25+01:00",
   "clubs": [
     {
       "club_url": "https://meetandplay.nl/club/70359",
@@ -30,7 +30,7 @@
       "club_name": "Tennis en Padel Meerzicht",
       "club_address": "Zalkerbos 320, 2716 KS Zoetermeer",
       "strategy": "rollend",
-      "window_days": 30,
+      "window_days": 29,
       "release_hours": []
     },
     {
@@ -50,9 +50,7 @@
       "strategy": "dagelijks",
       "window_days": 13,
       "release_hours": [
-        2,
-        3,
-        4
+        1
       ]
     },
     {
