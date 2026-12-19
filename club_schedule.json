@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:50+01:00",
+  "generated_at": "2026-12-19T18:42+01:00",
   "clubs": [
     {
       "club_url": "https://meetandplay.nl/club/70359",
@@ -141,14 +141,6 @@
       "release_hours": []
     },
     {
-      "club_url": "https://meetandplay.nl/club/75507",
-      "club_name": "T.C. T.O.E.G.-Rotterdam",
-      "club_address": "Weegbreestraat 14, 3053 JS ROTTERDAM",
-      "strategy": "geen",
-      "window_days": null,
-      "release_hours": []
-    },
-    {
       "club_url": "https://meetandplay.nl/club/32201",
       "club_name": "T.P.C. Rijpwetering",
       "club_address": "Oud Adeselaan 54, 2375 XE Rijpwetering",
@@ -160,14 +152,6 @@
       "club_url": "https://meetandplay.nl/club/81901",
       "club_name": "T.P.V. De Heksenmeppers",
       "club_address": "Touwslag 4, 3421 JG Oudewater",
-      "strategy": "geen",
-      "window_days": null,
-      "release_hours": []
-    },
-    {
-      "club_url": "https://meetandplay.nl/club/31534",
-      "club_name": "T.P.V. Zuid-West",
-      "club_address": "Schubertlaan 133, 2324 CR LEIDEN",
       "strategy": "geen",
       "window_days": null,
       "release_hours": []
@@ -208,14 +192,6 @@
       "club_url": "https://meetandplay.nl/club/30601",
       "club_name": "T.V. Ter Aar",
       "club_address": "Vosholstraat 29, 2461 AB TER AAR",
-      "strategy": "geen",
-      "window_days": null,
-      "release_hours": []
-    },
-    {
-      "club_url": "https://meetandplay.nl/club/70466",
-      "club_name": "TC Capelle",
-      "club_address": "Capelseweg 35, 2907 XA Capelle aan den IJssel",
       "strategy": "geen",
       "window_days": null,
       "release_hours": []
