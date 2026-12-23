@@ -1,13 +1,13 @@
 # Release-strategieën padelbanen (Meet & Play)
 
-_Automatisch gegenereerd op 2026-12-22 21:09 (Europe/Amsterdam) door `.github/workflows/booking-research.yml` op basis van de observaties van de laatste 30 dagen. Gemeten als niet-ingelogde bezoeker._
+_Automatisch gegenereerd op 2026-12-23 01:35 (Europe/Amsterdam) door `.github/workflows/booking-research.yml` op basis van de observaties van de laatste 30 dagen. Gemeten als niet-ingelogde bezoeker._
 
 | Club | Adres | Venster | Strategie | Vrijgave | Advies | Obs. |
 |---|---|---|---|---|---|---|
 | [A.T.V. Berkenrode](https://meetandplay.nl/club/70359) | Het Hoge Land 1, 2652 EA BERKEL EN RODENRIJS | 7 d | rollend | 7 × 24 uur vóór het slot | Start de booker precies 7 dagen vóór het gewenste slot, op de starttijd van het slot. | 55 |
-| [Hal 0172](https://meetandplay.nl/club/88191) | Nieuwveenseweg 39A, 2421 LB Nieuwkoop | 14 d | rollend | 14 × 24 uur vóór het slot | Start de booker precies 14 dagen vóór het gewenste slot, op de starttijd van het slot. | 49 |
+| [Hal 0172](https://meetandplay.nl/club/88191) | Nieuwveenseweg 39A, 2421 LB Nieuwkoop | 14 d | rollend | 14 × 24 uur vóór het slot | Start de booker precies 14 dagen vóór het gewenste slot, op de starttijd van het slot. | 50 |
 | [Tennis & Padel de Munnik](https://meetandplay.nl/club/31559) | Hoogmadeseweg 41c, 2351 CN Leiderdorp | 1 d | rollend | 1 × 24 uur vóór het slot | Start de booker precies 1 dagen vóór het gewenste slot, op de starttijd van het slot. | 53 |
-| [Tennis en Padel Meerzicht](https://meetandplay.nl/club/28541) | Zalkerbos 320, 2716 KS Zoetermeer | 29 d | rollend | 29 × 24 uur vóór het slot | Start de booker precies 29 dagen vóór het gewenste slot, op de starttijd van het slot. | 38 |
+| [Tennis en Padel Meerzicht](https://meetandplay.nl/club/28541) | Zalkerbos 320, 2716 KS Zoetermeer | 29 d | rollend | 29 × 24 uur vóór het slot | Start de booker precies 29 dagen vóór het gewenste slot, op de starttijd van het slot. | 39 |
 | [Lake Seven](https://meetandplay.nl/club/77405) | Strandweg 23 , 2761 DM Zevenhuizen | 6 d | dagelijks | dagelijks tussen 03:00 en 04:00, 6 dagen vooruit | Start de booker dagelijks tussen 03:00 en 04:00 en zoek 6 dagen vooruit. | 55 |
 | [My Padel Club Krimpen](https://meetandplay.nl/club/88115) | Krimpenerbosweg 4 , 2923 LA Krimpen aan den IJssel | 13 d | dagelijks | dagelijks om 04:00, 13 dagen vooruit | Start de booker dagelijks om 04:00 en zoek 13 dagen vooruit. | 55 |
 | [Sportcentrum midden Boskoop](https://meetandplay.nl/club/88093) | Sportlaan 1 , 2771RW Boskoop | 8 d | dagelijks | dagelijks tussen 04:00 en 05:00, 8 dagen vooruit | Start de booker dagelijks tussen 04:00 en 05:00 en zoek 8 dagen vooruit. | 55 |
