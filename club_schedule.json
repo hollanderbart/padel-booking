@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-24T13:35+01:00",
+  "generated_at": "2026-12-24T20:35+01:00",
   "clubs": [
-    {
-      "club_url": "https://meetandplay.nl/club/70359",
-      "club_name": "A.T.V. Berkenrode",
-      "club_address": "Het Hoge Land 1, 2652 EA BERKEL EN RODENRIJS",
-      "strategy": "rollend",
-      "window_days": 7,
-      "release_hours": []
-    },
     {
       "club_url": "https://meetandplay.nl/club/88191",
       "club_name": "Hal 0172",
@@ -73,6 +65,14 @@
       "release_hours": [
         4
       ]
+    },
+    {
+      "club_url": "https://meetandplay.nl/club/70359",
+      "club_name": "A.T.V. Berkenrode",
+      "club_address": "Het Hoge Land 1, 2652 EA BERKEL EN RODENRIJS",
+      "strategy": "onvoldoende data",
+      "window_days": 7,
+      "release_hours": []
     },
     {
       "club_url": "https://meetandplay.nl/club/28803",
