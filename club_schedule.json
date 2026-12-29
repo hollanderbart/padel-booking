@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:11+01:00",
+  "generated_at": "2026-12-29T14:37+01:00",
   "clubs": [
     {
       "club_url": "https://meetandplay.nl/club/88191",
@@ -22,7 +22,7 @@
       "club_name": "Tennis en Padel Meerzicht",
       "club_address": "Zalkerbos 320, 2716 KS Zoetermeer",
       "strategy": "rollend",
-      "window_days": 29,
+      "window_days": 30,
       "release_hours": []
     },
     {
@@ -40,9 +40,9 @@
       "club_name": "Sportcentrum midden Boskoop",
       "club_address": "Sportlaan 1 , 2771RW Boskoop",
       "strategy": "dagelijks",
-      "window_days": 8,
+      "window_days": 7,
       "release_hours": [
-        5
+        3
       ]
     },
     {
